@@ -8,7 +8,7 @@
         {
             "name": "deal",
             "source": "./plugins/deal",
-            "description": "AIが自分の立場からカードを推奨・理由・代替とともに起票し，ユーザーのOKで確定させる．"
+            "description": "エージェントがデッキからカードを推奨と理由とともに出し，ユーザのOKで確定させる．"
         },
         {
             "name": "toolkit-smith",
